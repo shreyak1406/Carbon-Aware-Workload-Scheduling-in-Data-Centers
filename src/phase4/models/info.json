@@ -1,0 +1,40 @@
+{
+  "n_train": 8000,
+  "n_test": 2000,
+  "models": {
+    "XGBoost": {
+      "RMSE": 8.887061766747298,
+      "MAE": 5.635325384162903,
+      "R2": 0.6805991253877617
+    },
+    "Random Forest": {
+      "RMSE": 9.011676221119204,
+      "MAE": 5.754180086458111,
+      "R2": 0.6715790423691758
+    },
+    "Linear Regression": {
+      "RMSE": 9.156336819147876,
+      "MAE": 5.905615177305648,
+      "R2": 0.6609504098221305
+    }
+  },
+  "importance": {
+    "workload_intensity": 0.33245319295590825,
+    "cpu_utilization": 0.6722325669005926,
+    "memory_utilization": -0.006871375837922855,
+    "network_throughput_gbps": 0.004237388262329489,
+    "inlet_temperature_c": -0.001497892807943302,
+    "cooling_efficiency": -0.003999083943192971,
+    "pue": 0.002221702843345241,
+    "server_type": 3.723684762307985,
+    "cooling_type": -0.005383575215034497,
+    "datacenter_region": 8.398668145031708,
+    "time_of_day": 0.0032392664950297244,
+    "energy_efficiency_class": -0.006645262661928086
+  },
+  "settings": {
+    "XGBoost": "400 trees, learning rate 0.03, depth 3, subsample 0.7, column subsample 0.7",
+    "Random Forest": "200 trees, min leaf size 3, sqrt(features) per split, no depth limit",
+    "Linear Regression": "ordinary least squares on standardized numbers + one-hot categories"
+  }
+}
